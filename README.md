@@ -1,0 +1,1 @@
+# Karanl-k-Mod-8.hafta
